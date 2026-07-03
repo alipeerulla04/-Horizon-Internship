@@ -1,0 +1,3 @@
+Title: Churn by Payment Method
+File: 05_payment_method_churn.png
+Insight: Electronic check users have the highest churn rate (~45.3%). Automatic payment methods (bank transfer, credit card) retain customers better.

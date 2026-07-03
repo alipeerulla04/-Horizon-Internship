@@ -1,0 +1,3 @@
+Title: Churn by Internet Service
+File: 06_internet_service_churn.png
+Insight: Fiber optic internet customers churn at ~41.9% versus DSL at ~19.0%. Fiber reliability or pricing may be an issue.

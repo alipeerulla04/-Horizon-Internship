@@ -1,0 +1,3 @@
+Title: Churn by Service Count
+File: 13_service_count_churn.png
+Insight: Customers with fewer services churn more. Customers with 7+ services have <10% churn. Bundling drives retention.

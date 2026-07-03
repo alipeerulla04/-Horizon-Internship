@@ -1,0 +1,3 @@
+Title: Sales by Sub-Category
+File: 04_subcategory_sales.png
+Insight: Phones and Chairs are top sub-categories. Fasteners and Labels have lowest sales. Focus marketing on high-performing sub-categories.

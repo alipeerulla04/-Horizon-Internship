@@ -1,0 +1,3 @@
+Title: Tenure Distribution
+File: 08_tenure_dist.png
+Insight: New customers (0-12 months) churn the most. Retention drops sharply in the first year. Loyalty programs for early tenure are critical.

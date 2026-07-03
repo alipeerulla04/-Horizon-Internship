@@ -1,0 +1,13 @@
+# Sales Performance Dashboard - Dependencies
+pandas==2.2.0
+numpy==1.26.3
+matplotlib==3.8.2
+seaborn==0.13.2
+jupyter==1.0.0
+notebook==7.0.6
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+pymysql==1.1.0
+openpyxl==3.1.2
+scipy==1.12.0
+scikit-learn==1.4.0

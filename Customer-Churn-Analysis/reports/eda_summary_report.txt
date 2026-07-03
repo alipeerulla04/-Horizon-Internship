@@ -1,0 +1,30 @@
+======================================================================
+CUSTOMER CHURN ANALYSIS - EDA SUMMARY REPORT
+======================================================================
+
+Total Customers: 7,043
+Churned: 1,869 (26.5%)
+Retained: 5,174 (73.5%)
+
+--- KEY BUSINESS INSIGHTS ---
+
+1. Churn Rate: 26.5% - Nearly 1 in 4 customers leave.
+2. Contract: Month-to-month customers churn at 42.7% vs 2.8% for 2-year contracts.
+3. Tenure: 47% of customers in first 12 months churn. Risk drops to 2.6% after 5 years.
+4. Senior Citizens: 41.7% churn rate vs 23.6% for non-seniors.
+5. Payment Method: Electronic check users churn at 45.3%. Auto-pay users stay longer.
+6. Internet: Fiber optic users churn at 41.9% vs DSL at 19%.
+7. Monthly Charges: Churned customers average $74 vs $61 for retained.
+8. Services: Customers with 1-2 services churn at 40%+; 7+ services at <10%.
+9. Family: Customers without partner/dependents churn significantly more.
+10. Revenue Impact: ~1,869 churned customers represent significant lost MRR.
+
+--- RECOMMENDATIONS ---
+- Offer incentives to switch from month-to-month to annual contracts.
+- Create a senior citizen loyalty program with dedicated support.
+- Promote automatic payment methods (discount for auto-pay).
+- Bundle services - customers with more services stay longer.
+- Target first-year customers with proactive engagement and check-ins.
+- Investigate fiber optic service issues causing higher churn.
+
+======================================================================

@@ -1,0 +1,3 @@
+Title: Yearly Sales Performance
+File: 02_yearly_sales.png
+Insight: Year-over-year sales grew consistently from 2014 to 2017, with 2017 showing the highest performance.

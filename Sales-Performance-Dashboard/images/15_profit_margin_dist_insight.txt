@@ -1,0 +1,3 @@
+Title: Profit Margin Distribution
+File: 15_profit_margin_dist.png
+Insight: Most orders have positive profit margins, but a significant number fall below 0%. Negative margins are often linked to high discounts.

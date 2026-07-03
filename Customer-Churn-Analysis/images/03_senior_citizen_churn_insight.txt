@@ -1,0 +1,3 @@
+Title: Churn by Senior Citizen
+File: 03_senior_citizen_churn.png
+Insight: Senior citizens churn at a significantly higher rate (~41.7%) compared to non-seniors (~23.6%). Target senior retention programs.

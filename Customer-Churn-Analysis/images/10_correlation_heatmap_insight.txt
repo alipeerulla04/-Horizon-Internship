@@ -1,0 +1,3 @@
+Title: Correlation Heatmap
+File: 10_correlation_heatmap.png
+Insight: Tenure has the strongest negative correlation with churn (-0.35). Monthly charges show positive correlation with churn (0.19).

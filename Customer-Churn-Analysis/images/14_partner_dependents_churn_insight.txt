@@ -1,0 +1,3 @@
+Title: Churn by Partner/Dependents
+File: 14_partner_dependents_churn.png
+Insight: Customers without a partner (~33%) and without dependents (~31%) churn significantly more. Family-oriented customers stay longer.

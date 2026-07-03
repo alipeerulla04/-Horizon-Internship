@@ -1,0 +1,3 @@
+Title: Churn by Gender
+File: 02_gender_churn.png
+Insight: Churn rate is nearly identical between Male and Female customers, suggesting gender is not a key churn driver.

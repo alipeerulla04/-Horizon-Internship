@@ -1,0 +1,3 @@
+Title: Churn by Charge Category
+File: 12_charge_category_churn.png
+Insight: High-charge customers churn at ~33.9% vs Low-charge at ~11.8%. Pricing strategy for high-tier plans needs review.

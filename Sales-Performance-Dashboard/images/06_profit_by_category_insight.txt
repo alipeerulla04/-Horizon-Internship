@@ -1,0 +1,3 @@
+Title: Profit by Category
+File: 06_profit_by_category.png
+Insight: Technology generates the highest profit. Furniture has the lowest profit margin despite high sales volume.

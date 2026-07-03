@@ -1,0 +1,3 @@
+Title: Top 10 Customers
+File: 08_top_customers.png
+Insight: Top customers are high-value accounts. Loyalty programs and personalized outreach can maximize retention.

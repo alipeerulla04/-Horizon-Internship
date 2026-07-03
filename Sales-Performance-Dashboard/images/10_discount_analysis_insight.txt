@@ -1,0 +1,3 @@
+Title: Discount Analysis
+File: 10_discount_analysis.png
+Insight: Most orders have 0% discount. Higher discounts (>0.3) correlate with lower or negative profit. Discounts should be optimized.

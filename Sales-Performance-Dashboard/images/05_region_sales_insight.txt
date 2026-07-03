@@ -1,0 +1,3 @@
+Title: Sales by Region
+File: 05_region_sales.png
+Insight: West region leads in sales, followed by East, Central, and South. Regional marketing strategies should be tailored accordingly.

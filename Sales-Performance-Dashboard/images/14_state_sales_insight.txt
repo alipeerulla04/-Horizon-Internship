@@ -1,0 +1,3 @@
+Title: Top States by Sales
+File: 14_state_sales.png
+Insight: California and New York are the highest revenue states. Regional expansion into underperforming states presents growth opportunity.

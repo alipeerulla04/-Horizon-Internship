@@ -1,0 +1,26 @@
+# Customer Churn Analysis - Dependencies
+# Python 3.9+
+
+# Data manipulation
+pandas==2.2.0
+numpy==1.26.3
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.2
+
+# Jupyter for notebooks
+jupyter==1.0.0
+notebook==7.0.6
+
+# SQL connections (optional)
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9  # PostgreSQL
+pymysql==1.1.0           # MySQL
+
+# Excel
+openpyxl==3.1.2
+
+# Utilities
+scipy==1.12.0
+scikit-learn==1.4.0      # For future ML extension

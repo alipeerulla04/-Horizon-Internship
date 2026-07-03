@@ -1,0 +1,3 @@
+Title: Total Charges Distribution
+File: 09_total_charges_dist.png
+Insight: Customers with lower total charges churn more, likely because they are newer. Long-tenure customers generate more revenue and stay longer.

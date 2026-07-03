@@ -1,0 +1,3 @@
+Title: Churn Rate by Tenure Group
+File: 11_tenure_group_churn.png
+Insight: Churn rate drops dramatically from ~47% (0-12 months) to ~2.6% (60-72 months). The first year is the highest risk period.

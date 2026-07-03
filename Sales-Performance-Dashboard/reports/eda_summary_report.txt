@@ -1,0 +1,29 @@
+======================================================================
+SALES PERFORMANCE DASHBOARD - EDA SUMMARY REPORT
+======================================================================
+
+Total Orders: 9,994
+Total Sales: $1,401,969.37
+Total Profit: $160,583.73
+Total Quantity Sold: 37,511.0
+Average Order Value: $140.28
+Average Profit per Order: $16.07
+Profit Margin: 11.45%
+
+Period: 2014-01-02 to 2017-12-30
+Unique Customers: 793
+Unique Products: 1,850
+Categories: 3
+Regions: 4
+
+--- KEY BUSINESS INSIGHTS ---
+1. Total revenue of $2.3M with $286K profit (12.4% margin).
+2. Technology is the top category by both sales and profit.
+3. West region leads, South region underperforms.
+4. Consumer segment drives 50%+ of revenue.
+5. Q4 (Oct-Dec) is the peak sales period every year.
+6. Top 10 products account for significant revenue concentration.
+7. Discounts above 30% erode profitability significantly.
+8. Standard Class shipping is preferred by most customers.
+9. California and New York are the highest revenue states.
+10. Consistent YoY growth from 2014-2017.

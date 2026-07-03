@@ -1,0 +1,3 @@
+Title: Churn Distribution
+File: 01_churn_distribution.png
+Insight: 26.5% of customers have churned. This is a significant retention problem.

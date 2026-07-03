@@ -1,0 +1,3 @@
+Title: Monthly Sales Trend
+File: 01_monthly_sales_trend.png
+Insight: Sales show seasonal peaks in November-December (holiday season) and dips in February. Overall upward trend from 2014-2017.

@@ -1,0 +1,3 @@
+Title: Churn by Contract Type
+File: 04_contract_churn.png
+Insight: Month-to-month contracts have the highest churn rate (~42.7%). One-year (~11.3%) and two-year (~2.8%) contracts retain customers far better.

@@ -1,0 +1,3 @@
+Title: Monthly Charges Distribution
+File: 07_monthly_charges_dist.png
+Insight: Churned customers tend to have higher monthly charges ($70+). Lower monthly charges correlate with better retention.

@@ -1,0 +1,3 @@
+Title: Top 10 Products
+File: 07_top_products.png
+Insight: Top 10 products contribute significantly to revenue. Cisco TelePresence and Canon imageCLASS lead the list.

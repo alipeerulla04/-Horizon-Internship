@@ -1,0 +1,3 @@
+Title: Quarterly Sales
+File: 13_quarterly_sales.png
+Insight: Q4 (holiday season) consistently shows the highest sales each year. Q1 typically has the lowest sales.
