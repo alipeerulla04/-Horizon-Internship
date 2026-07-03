@@ -114,7 +114,8 @@ Horizon-Internship/
 
 **Data Analyst**  
 Horizon Internship  
-[LinkedIn Profile] | [GitHub Portfolio]
+[LinkedIn Profile: www.linkedin.com/in/shaik-mohammad-ali-peerulla-8522973a4] 
+[GitHub Portfolio: https://github.com/alipeerulla04]
 
 ---
 
